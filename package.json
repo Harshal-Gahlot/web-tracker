@@ -1,0 +1,20 @@
+{
+  "name": "website-time-tracker",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "copy": "cp src/manifest.json dist/manifest.json && cp src/popup.html dist/popup.html",
+    "build:js": "bun build ./src/background.ts ./src/content.ts ./src/popup.ts --outdir ./dist --target browser",
+    "build:css": "bun ./node_modules/.bin/tailwindcss -i ./src/input.css -o ./dist/style.css",
+    "build": "bun run copy && bun run build:js && bun run build:css",
+    "watch": "bun run copy && concurrently \"bun build ./src/background.ts ./src/content.ts ./src/popup.ts --outdir ./dist --target browser --watch\" \"bun ./node_modules/.bin/tailwindcss -i ./src/input.css -o ./dist/style.css --watch\""
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "@types/bun": "latest",
+    "@types/chrome": "^0.1.32",
+    "concurrently": "^9.2.1",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.0.0"
+  }
+}

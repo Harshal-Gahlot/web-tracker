@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "tracker",
+  "version": "1.0.0",
+  "description": "website time tracker.",
+  "author": "Harshal",
+  "action": {
+    "default_popup": "/popup.html",
+    "default_title": "tracker"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ]
+}
