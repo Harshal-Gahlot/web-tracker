@@ -7,8 +7,20 @@
 
 <body class="w-64 p-4 bg-slate-50">
   <h1 class="text-xl font-bold text-blue-600 mb-2">Time Tracker</h1>
-  <p class="text-sm text-gray-600">Tracking active...</p>
-  <script src="popup.js"></script>
+
+  <table id="time-table" class="w-full text-left border-collapse">
+    <thead>
+      <tr class="border-b border-gray-300 flex justify-between">
+        <th class="p-2">Website</th>
+        <th class="p-2">Time (HH:MM)</th>
+      </tr>
+    </thead>
+    <tbody id="table-body">
+
+    </tbody>
+  </table>
+
+  <script src="popup.js" type="module"></script>
 </body>
 
 </html>

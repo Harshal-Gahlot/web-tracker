@@ -1,5 +1,6 @@
-let hostname: string = window.location.hostname;
+let hostname: string = window.location.hostname.replace(/www\.|\.com/g, "");
 let startTimer: number = Date.now();
+console.log("tracker is running");
 
 function updateStorage() {
   const now = Date.now();

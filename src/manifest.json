@@ -5,12 +5,15 @@
   "description": "website time tracker.",
   "author": "Harshal",
   "action": {
-    "default_popup": "/popup.html",
+    "default_popup": "popup.html",
     "default_title": "tracker"
   },
-  "permissions": [
-    "storage",
-    "activeTab",
-    "scripting"
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
   ]
 }
